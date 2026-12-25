@@ -13,8 +13,8 @@ Ce dépôt regroupe trois travaux pratiques réalisés dans le cadre du module *
 
 | TP | Intitulé | Dossier |
 | --- | --- | --- |
-| TP2 | SOAP Provider | `spring-boot-soap-ws-excellent-complet/spring-boot-soap-ws-excellent/` |
-| TP3 | SOAP Consumer | `spring-boot-soap-ws-client1/` |
+| TP2 | SOAP Provider | `TP2-SOAP-Provider/` |
+| TP3 | SOAP Consumer | `TP3-SOAP-Consumer/` |
 | TP4 | REST Employee Management | `TP4-REST-Spring-Boot/` |
 
 Le projet SoapUI fourni pour tester l'éligibilité au prêt est `LoanEligibilityProject-soapui-project.xml`.
