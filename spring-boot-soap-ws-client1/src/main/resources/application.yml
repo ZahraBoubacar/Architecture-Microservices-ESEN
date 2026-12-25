@@ -1,0 +1,10 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: spring-boot-soap-ws-client1
+
+soap:
+  provider:
+    url: http://localhost:8081/ws

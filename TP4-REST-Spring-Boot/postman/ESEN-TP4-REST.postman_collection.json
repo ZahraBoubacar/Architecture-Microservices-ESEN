@@ -1,0 +1,17 @@
+{
+  "info": {
+    "name": "ESEN - TP4 REST Employee API",
+    "_postman_id": "b7cda0f8-4b34-4e5b-bf87-8f0c9a2e4f10",
+    "description": "Tests CRUD de l'API Employee Spring Boot REST",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{"key":"baseUrl","value":"http://localhost:8083"}],
+  "item": [
+    {"name":"1 - Create employee","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\"firstName\":\"Amine\",\"lastName\":\"Ali\",\"emailId\":\"amine@example.com\"}","options":{"raw":{"language":"json"}}},"url":"{{baseUrl}}/api/v1/employees"}},
+    {"name":"2 - Get all employees","request":{"method":"GET","url":"{{baseUrl}}/api/v1/employees"}},
+    {"name":"3 - Get employee by ID (replace 1 if needed)","request":{"method":"GET","url":"{{baseUrl}}/api/v1/employees/1"}},
+    {"name":"4 - Update employee (replace 1 if needed)","request":{"method":"PUT","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\"firstName\":\"Amine\",\"lastName\":\"Boubacar\",\"emailId\":\"amine.boubacar@example.com\"}","options":{"raw":{"language":"json"}}},"url":"{{baseUrl}}/api/v1/employees/1"}},
+    {"name":"5 - Delete employee (replace 1 if needed)","request":{"method":"DELETE","url":"{{baseUrl}}/api/v1/employees/1"}},
+    {"name":"6 - Validation error example","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\"firstName\":\"\",\"lastName\":\"Ali\",\"emailId\":\"email-invalide\"}","options":{"raw":{"language":"json"}}},"url":"{{baseUrl}}/api/v1/employees"}}
+  ]
+}
